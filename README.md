@@ -15,37 +15,9 @@ Building LLM-powered workflows **with guardrails and human oversight**, for supp
 
 ---
 
-## ⛵ Captain's Log
-
-```text
-╔══════════════════════════════════════╗
-║      C A P T A I N ' S   L O G       ║
-║                                      ║
-║  Captain : CJ (Carl Joshua Coloma)   ║
-║  Ship    : Python / FastAPI / React  ║
-║  Cargo   : LLM workflows, RAG, CV    ║
-║  Heading : AI Automation Engineering ║
-║  Mission : Ship reliable AI systems  ║
-║  Port    : Manila, Philippines       ║
-║                                      ║
-║      STATUS: SAILING, SHIPPING       ║
-╚══════════════════════════════════════╝
-```
-
----
-
 ## 👤 About
 
 I'm an AI engineer who likes turning messy, manual workflows into reliable systems. I've done **three AI internships** and won the **Overall Best Thesis award** for **Powerlift**. Right now I'm working through a structured roadmap and shipping one project at a time.
-
-## 💡 What I Do
-
-| | |
-|---|---|
-| 🎫 **Support triage** | LLM workflows that classify, route, and draft replies, with a human in the loop |
-| 📄 **Document intake** | Pipelines that extract, validate, and structure incoming documents |
-| 🔎 **Research operations** | RAG and agentic workflows that gather, summarize, and cite sources |
-| 👁️ **Computer vision** | Detection and tracking tools built on YOLOv8 |
 
 ## 🛠️ Tech Stack
 
@@ -58,18 +30,9 @@ I'm an AI engineer who likes turning messy, manual workflows into reliable syste
 
 **Focus areas:** Agentic workflows · RAG · LLM evaluation · Machine learning · Computer vision
 
-## 🎯 Current Focus
-
-- 🎯 Going deeper on **LLM evaluation** and **agentic workflows**
-- 🧪 Building **RAG pipelines** that can be measured, not just demoed
-- 📦 Shipping one project at a time, every one in a public repo
-
-## 📬 Get in Touch
-
-Open to AI engineering and automation roles. The fastest way to reach me is [LinkedIn](https://www.linkedin.com/in/carl-joshua-coloma), or see my work at [carlcoloma.vercel.app](https://carlcoloma.vercel.app).
 
 ---
 
 <div align="center">
-  <sub>AI Automation Engineer · Philippines 🇵🇭 · one shipped project at a time</sub>
+  <sub>AI Automation Engineer · Philippines 🇵🇭 </sub>
 </div>
