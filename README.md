@@ -1,9 +1,7 @@
 <div align="center">
 
 # Hi, I'm CJ 👋
-### AI Engineer · Manila, Philippines 🇵🇭
-
-Building LLM-powered workflows **with guardrails and human oversight**, for support triage, document intake, and research operations.
+### AI Engineer · Manila
 
 <p>
   <a href="https://carlcoloma.vercel.app"><img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=vercel&logoColor=white"/></a>
