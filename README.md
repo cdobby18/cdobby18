@@ -1,7 +1,7 @@
 <div align="center">
 
 # Hi, I'm CJ 👋
-### AI Automation Engineer · Manila, Philippines 🇵🇭
+### AI Engineer · Manila, Philippines 🇵🇭
 
 Building LLM-powered workflows **with guardrails and human oversight**, for support triage, document intake, and research operations.
 
@@ -15,20 +15,6 @@ Building LLM-powered workflows **with guardrails and human oversight**, for supp
 
 ---
 
-## 🛠️ Tech Stack
-
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-  <img src="https://img.shields.io/badge/YOLOv8-111F68?style=for-the-badge"/>
-</p>
-
-**Focus areas:** Agentic workflows · RAG · LLM evaluation · Machine learning · Computer vision
-
-
----
-
 <div align="center">
-  <sub>AI Automation Engineer · Philippines 🇵🇭 </sub>
+  <sub>AI Engineer · Philippines 🇵🇭 </sub>
 </div>
