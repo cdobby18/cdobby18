@@ -12,7 +12,3 @@
 </div>
 
 ---
-
-<div align="center">
-  <sub>AI Engineer · Philippines 🇵🇭 </sub>
-</div>
