@@ -15,10 +15,6 @@ Building LLM-powered workflows **with guardrails and human oversight**, for supp
 
 ---
 
-## 👤 About
-
-I'm an AI engineer who likes turning messy, manual workflows into reliable systems. I've done **three AI internships** and won the **Overall Best Thesis award** for **Powerlift**. Right now I'm working through a structured roadmap and shipping one project at a time.
-
 ## 🛠️ Tech Stack
 
 <p>
